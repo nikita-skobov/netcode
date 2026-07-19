@@ -1,0 +1,11 @@
+[package]
+name = "shared"
+version = "0.1.0"
+rust-version.workspace = true
+edition.workspace = true
+
+[dependencies]
+multiplayergameserverlib = { path = "../../../../" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+log = "0.4.33"

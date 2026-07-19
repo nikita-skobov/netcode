@@ -1,0 +1,10 @@
+[package]
+name = "server"
+version = "0.1.0"
+rust-version.workspace = true
+edition.workspace = true
+
+[dependencies]
+multiplayergameserverlib = { path = "../../../../", features = ["server"] }
+shared = { path = "../shared" }
+tower-http = { version = "0.6.1", features = ["fs"] }

@@ -1,0 +1,27 @@
+[package]
+name = "multiplayergameserverlib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+log = "0.4.33"
+serde = { version = "1.0", features = ["derive"]}
+postcard = { version = "1.0.0", features = ["alloc"] }
+tokio = { version = "1.0", features = ["full"], optional = true }
+axum = { version = "=0.8.9", features = ["ws"], optional = true }
+axum-extra = { version = "*", features = ["typed-header"], optional = true }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"], optional = true }
+headers = { version = "0.4", optional = true }
+
+[features]
+default = []
+
+server = [
+    "dep:tokio",
+    "dep:axum",
+    "dep:axum-extra",
+    "dep:futures-util",
+    "dep:headers",
+]
+
+ws = []

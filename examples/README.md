@@ -1,0 +1,3 @@
+# Examples
+
+the crate is meant to be used both in a server and in the game client. this makes e2e examples tricky since each example needs multiple crates to illustrate the netcode of the example. therefore all examples are cargo workspaces. to try out a specific example you must `cd` into the example directory, example `cd examples/hello_world`. Within each example is a README.md explaining what the example illustrates as well as a `run.sh` script to compile and run the example server. after running `run.sh` you can open your browser to http://localhost:3000 to see the example application in your browser.

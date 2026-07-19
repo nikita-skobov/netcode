@@ -1,0 +1,12 @@
+[package]
+name = "game"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+macroquad = { git = "https://github.com/not-fl3/macroquad.git", rev = "92279a746405949138616714918fc0f120171352" }
+shared = { path = "../shared" }
+multiplayergameserverlib = { path = "../../../../", features = ["ws"] }
+serde_json = { workspace = true }
+serde = { workspace = true }
+log = "0.4.33"
